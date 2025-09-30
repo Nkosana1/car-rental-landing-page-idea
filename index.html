@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpeedRent | Premium Car Rental</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-car"></i>
+                <span>SpeedRent</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#fleet" class="nav-link">Our Fleet</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="btn-login" id="loginBtn">Login</button>
+                <button class="btn-signup" id="signupBtn">Sign Up</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Drive Your <span class="highlight">Dream Car</span> Today</h1>
+                <p>Premium car rental service with the latest models, competitive prices, and exceptional customer service. Book online in minutes!</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" id="bookNowBtn">
+                        <i class="fas fa-calendar-check"></i>
+                        Book Now
+                    </button>
+                    <button class="btn-secondary" id="exploreFleetBtn">
+                        <i class="fas fa-search"></i>
+                        Explore Fleet
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>500+</h3>
+                        <p>Vehicles</p>
+                    </div>
+                    <div class="stat">
+                        <h3>50+</h3>
+                        <p>Locations</p>
+                    </div>
+                    <div class="stat">
+                        <h3>24/7</h3>
+                        <p>Support</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="car-slider">
+                    <div class="car-slide active">
+                        <div class="car-card">
+                            <div class="car-image sports-car"></div>
+                            <div class="car-info">
+                                <h3>Sports Car</h3>
+                                <p>From $99/day</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="car-slide">
+                        <div class="car-card">
+                            <div class="car-image suv"></div>
+                            <div class="car-info">
+                                <h3>Luxury SUV</h3>
+                                <p>From $129/day</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="car-slide">
+                        <div class="car-card">
+                            <div class="car-image sedan"></div>
+                            <div class="car-info">
+                                <h3>Premium Sedan</h3>
+                                <p>From $79/day</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-btn prev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Booking Form -->
+    <section class="quick-booking">
+        <div class="container">
+            <div class="booking-form">
+                <h2>Find Your Perfect Ride</h2>
+                <form id="bookingForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="pickupLocation"><i class="fas fa-map-marker-alt"></i> Pick-up Location</label>
+                            <input type="text" id="pickupLocation" placeholder="Enter city or airport" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="returnLocation"><i class="fas fa-map-marker-alt"></i> Return Location</label>
+                            <input type="text" id="returnLocation" placeholder="Same as pick-up" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="pickupDate"><i class="fas fa-calendar-alt"></i> Pick-up Date</label>
+                            <input type="date" id="pickupDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="returnDate"><i class="fas fa-calendar-alt"></i> Return Date</label>
+                            <input type="date" id="returnDate" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="carType"><i class="fas fa-car"></i> Car Type</label>
+                            <select id="carType" required>
+                                <option value="">Select Car Type</option>
+                                <option value="economy">Economy</option>
+                                <option value="compact">Compact</option>
+                                <option value="midsize">Mid-size</option>
+                                <option value="standard">Standard</option>
+                                <option value="fullsize">Full-size</option>
+                                <option value="premium">Premium</option>
+                                <option value="luxury">Luxury</option>
+                                <option value="suv">SUV</option>
+                                <option value="minivan">Minivan</option>
+                                <option value="sports">Sports Car</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-primary btn-search">
+                            <i class="fas fa-search"></i>
+                            Search Cars
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fleet Section -->
+    <section id="fleet" class="fleet">
+        <div class="container">
+            <h2>Our Premium Fleet</h2>
+            <p class="section-subtitle">Choose from our wide selection of vehicles for every need and budget</p>
+            
+            <div class="fleet-filters">
+                <button class="filter-btn active" data-filter="all">All Cars</button>
+                <button class="filter-btn" data-filter="economy">Economy</button>
+                <button class="filter-btn" data-filter="suv">SUV</button>
+                <button class="filter-btn" data-filter="luxury">Luxury</button>
+                <button class="filter-btn" data-filter="sports">Sports</button>
+            </div>
+            
+            <div class="fleet-grid" id="carGrid">
+                <!-- Cars will be dynamically loaded here -->
+            </div>
+            
+            <div class="fleet-cta">
+                <button class="btn-primary btn-large" id="viewAllBtn">
+                    <i class="fas fa-eye"></i>
+                    View All Vehicles
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Why Choose SpeedRent?</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h3>Best Price Guarantee</h3>
+                    <p>We offer the most competitive prices with no hidden fees. Found a better deal? We'll match it!</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Full Insurance Coverage</h3>
+                    <p>Comprehensive insurance included with every rental for complete peace of mind.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>24/7 Roadside Assistance</h3>
+                    <p>Our support team is available round the clock to assist you wherever you are.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h3>Flexible Cancellation</h3>
+                    <p>Change or cancel your booking for free up to 24 hours before pickup.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers -->
+    <section class="offers">
+        <div class="container">
+            <h2>Special Offers</h2>
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <div class="offer-badge">Limited Time</div>
+                    <h3>Weekend Getaway</h3>
+                    <p>Get 30% off on weekend rentals. Minimum 2-day rental required.</p>
+                    <div class="offer-price">
+                        <span class="old-price">$129</span>
+                        <span class="new-price">$90/day</span>
+                    </div>
+                    <button class="btn-primary">Book Now</button>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-badge">Popular</div>
+                    <h3>Monthly Special</h3>
+                    <p>Rent for a month and get 40% discount plus free additional driver.</p>
+                    <div class="offer-price">
+                        <span class="old-price">$2,499</span>
+                        <span class="new-price">$1,499/month</span>
+                    </div>
+                    <button class="btn-primary">Book Now</button>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-badge">New</div>
+                    <h3>Business Travel</h3>
+                    <p>Special rates for corporate clients with premium vehicle selection.</p>
+                    <div class="offer-price">
+                        <span class="old-price">$159</span>
+                        <span class="new-price">$119/day</span>
+                    </div>
+                    <button class="btn-primary">Book Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2>What Our Customers Say</h2>
+            <div class="testimonials-slider">
+                <div class="testimonial active">
+                    <div class="testimonial-content">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"The booking process was incredibly smooth, and the car was in perfect condition. Will definitely use SpeedRent again!"</p>
+                        <div class="customer">
+                            <div class="customer-avatar"></div>
+                            <div class="customer-info">
+                                <h4>Michael Johnson</h4>
+                                <span>Business Traveler</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p>"Amazing service! The SUV we rented was perfect for our family vacation. Clean, comfortable, and reliable."</p>
+                        <div class="customer">
+                            <div class="customer-avatar"></div>
+                            <div class="customer-info">
+                                <h4>Sarah Williams</h4>
+                                <span>Family Vacation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"As a frequent traveler, I've used many rental services. SpeedRent stands out for their professionalism and quality vehicles."</p>
+                        <div class="customer">
+                            <div class="customer-avatar"></div>
+                            <div class="customer-info">
+                                <h4>David Chen</h4>
+                                <span>Frequent Renter</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-controls">
+                <button class="testimonial-btn active" data-index="0"></button>
+                <button class="testimonial-btn" data-index="1"></button>
+                <button class="testimonial-btn" data-index="2"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Hit the Road?</h2>
+                <p>Join thousands of satisfied customers who trust SpeedRent for their transportation needs</p>
+                <div class="cta-buttons">
+                    <button class="btn-primary btn-large" id="ctaBookBtn">
+                        <i class="fas fa-car"></i>
+                        Book Your Car Now
+                    </button>
+                    <button class="btn-secondary btn-large" id="ctaCallBtn">
+                        <i class="fas fa-phone"></i>
+                        Call Us: 1-800-SPEEDRENT
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-car"></i>
+                        <span>SpeedRent</span>
+                    </div>
+                    <p>Premium car rental service with the latest models and exceptional customer service.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#fleet">Our Fleet</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Car Rental</a></li>
+                        <li><a href="#">Airport Transfer</a></li>
+                        <li><a href="#">Long Term Rental</a></li>
+                        <li><a href="#">Corporate Rental</a></li>
+                        <li><a href="#">Luxury Cars</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Drive Street, City, State 12345</li>
+                        <li><i class="fas fa-phone"></i> 1-800-SPEEDRENT</li>
+                        <li><i class="fas fa-envelope"></i> info@speedrent.com</li>
+                        <li><i class="fas fa-clock"></i> 24/7 Customer Support</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for special offers and updates</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="Enter your email">
+                        <button class="btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 SpeedRent. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Book Your Car</h2>
+            <form class="booking-modal-form">
+                <div class="form-group">
+                    <label for="modalCarType">Car Type</label>
+                    <select id="modalCarType" required>
+                        <option value="">Select Car Type</option>
+                        <option value="economy">Economy</option>
+                        <option value="compact">Compact</option>
+                        <option value="midsize">Mid-size</option>
+                        <option value="standard">Standard</option>
+                        <option value="fullsize">Full-size</option>
+                        <option value="premium">Premium</option>
+                        <option value="luxury">Luxury</option>
+                        <option value="suv">SUV</option>
+                        <option value="minivan">Minivan</option>
+                        <option value="sports">Sports Car</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="modalPickupDate">Pick-up Date</label>
+                    <input type="date" id="modalPickupDate" required>
+                </div>
+                <div class="form-group">
+                    <label for="modalReturnDate">Return Date</label>
+                    <input type="date" id="modalReturnDate" required>
+                </div>
+                <div class="form-group">
+                    <label for="modalLocation">Location</label>
+                    <input type="text" id="modalLocation" placeholder="Enter location" required>
+                </div>
+                <button type="submit" class="btn-primary btn-full">Complete Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
